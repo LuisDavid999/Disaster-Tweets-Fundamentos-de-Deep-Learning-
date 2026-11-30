@@ -47,7 +47,7 @@ Los datos no se incluyen en el repositorio. Para ejecutar los notebooks:
 
 El notebook 05 descarga además los vectores [GloVe Twitter](https://nlp.stanford.edu/projects/glove/) de 100 dimensiones (unos 406 MB, sin cuenta) desde [gensim-data](https://github.com/RaRe-Technologies/gensim-data).
 
-El notebook 06 descarga con [KerasHub](https://keras.io/keras_hub/) el modelo público `distil_bert_base_en_uncased`.
+El notebook 06 descarga con [KerasHub](https://keras.io/keras_hub/) el modelo público `distil_bert_base_en_uncased` y, desde Hugging Face, el tokenizador de [`distilbert-base-uncased`](https://huggingface.co/distilbert/distilbert-base-uncased).
 
 ## Resultados
 
