@@ -5,11 +5,9 @@ Clasificación de tweets para distinguir reportes de desastres reales de usos me
 Proyecto del curso Fundamentos de Deep Learning, Universidad de Antioquia.
 Autor: Luis David Martínez Galindo.
 
-> **Estado:** en implementación. Las secciones marcadas como *Pendiente* aún no están hechas.
-
 ## Video
 
-*Pendiente: enlace al video de presentación en YouTube.*
+Video de presentación en YouTube: https://youtu.be/bN7ABtQYgAw
 
 ## Documentos
 
