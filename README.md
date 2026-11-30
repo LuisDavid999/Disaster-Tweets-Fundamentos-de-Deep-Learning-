@@ -27,8 +27,8 @@ Cada notebook debe ejecutarse por separado en Google Colab con «Entorno de ejec
 | `03 - arquitectura de linea de base.ipynb` | TF-IDF con modelos lineales | Verificado en Colab |
 | `04 - modelos de secuencia.ipynb` | BiGRU y BiLSTM | Verificado en Colab |
 | `05 - embeddings glove.ipynb` | Modelos recurrentes con GloVe | Verificado en Colab |
-| `06 - distilbert.ipynb` | Comparación con un Transformer (requiere GPU) | Falta ejecutarlo en Colab |
-| `07 - comparacion de resultados.ipynb` | Métricas, errores y latencia | Verificado en Colab |
+| `06 - distilbert.ipynb` | Comparación con un Transformer (requiere GPU) | Verificado en Colab |
+| `07 - comparacion de resultados.ipynb` | Métricas, errores y latencia | Falta repetirlo en Colab con los cuatro modelos |
 
 ## Datos
 
@@ -56,9 +56,9 @@ El notebook 06 descarga con [KerasHub](https://keras.io/keras_hub/) el modelo p�
 | TF-IDF + regresión logística (línea de base) | 0.737 | 0.780 | 0.726 | 0.789 | 3.5 | — |
 | BiGRU con `keyword` (embeddings desde cero) | 0.726 | 0.758 | 0.776 | 0.762 | 8.3 | — |
 | BiGRU + GloVe con ajuste fino | 0.753 | 0.790 | 0.759 | 0.797 | 8.5 | — |
-| DistilBERT | — | — | — | — | — | — |
+| DistilBERT sin URL | 0.756 | 0.799 | 0.728 | 0.809 | 9.3 (GPU) | — |
 
-Métricas sobre la partición de prueba interna, con el umbral elegido en validación. Latencia medida en CPU en un equipo local.
+Métricas sobre la partición de prueba interna, con el umbral elegido en validación. Latencia medida en CPU en un equipo local, salvo la de DistilBERT, medida en GPU en Colab. Las diferencias de F1 frente a la línea de base no son concluyentes (ver el notebook 07).
 
 ## Limitaciones
 
