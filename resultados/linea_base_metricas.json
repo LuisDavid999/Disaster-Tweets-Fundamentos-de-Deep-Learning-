@@ -1,0 +1,39 @@
+{
+  "modelo": "regresion_logistica C=3",
+  "entrada": "texto_kw",
+  "validacion": {
+    "umbral": 0.42,
+    "f1_clase1": 0.7661574618096357,
+    "f1_macro": 0.8006429396869222,
+    "precision": 0.7563805104408353,
+    "recall": 0.7761904761904762,
+    "accuracy": 0.8066083576287658,
+    "bce": 0.44464543299072185,
+    "falsos_negativos": 94,
+    "falsos_positivos": 105
+  },
+  "prueba": {
+    "umbral": 0.42,
+    "f1_clase1": 0.7369696969696969,
+    "f1_macro": 0.780488092604881,
+    "precision": 0.7487684729064039,
+    "recall": 0.7255369928400954,
+    "accuracy": 0.7891156462585034,
+    "bce": 0.46034909103486393,
+    "falsos_negativos": 115,
+    "falsos_positivos": 102
+  },
+  "prueba_emergencia": {
+    "umbral": 0.37,
+    "f1_clase1": 0.7274826789838337,
+    "f1_macro": 0.7647480509013128,
+    "precision": 0.7046979865771812,
+    "recall": 0.7517899761336515,
+    "accuracy": 0.7706511175898931,
+    "bce": 0.46034909103486393,
+    "falsos_negativos": 104,
+    "falsos_positivos": 132
+  },
+  "latencia_p50_ms": 2.4652999999990044,
+  "latencia_p95_ms": 3.4620900000003725
+}

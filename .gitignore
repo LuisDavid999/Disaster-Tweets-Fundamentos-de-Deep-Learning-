@@ -1,0 +1,17 @@
+# Datos y credenciales: no se versionan
+datos/
+*.zip
+train.csv
+test.csv
+sample_submission.csv
+kaggle.json
+
+# Modelos y descargas
+*.keras
+*.h5
+glove*
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
