@@ -1,0 +1,169 @@
+{
+  "modelo": "D_bigru_keyword",
+  "configuracion": {
+    "longitud": 40,
+    "vocabulario_max": 5000,
+    "epocas_max": 20,
+    "paciencia": 3,
+    "lote": 32,
+    "tasa_aprendizaje": 0.001,
+    "semillas": [
+      42,
+      43,
+      44
+    ],
+    "celda": "gru",
+    "bidireccional": true,
+    "dim_embedding": 64,
+    "unidades": 32,
+    "dropout": 0.4,
+    "entrada": "texto_kw"
+  },
+  "validacion": {
+    "umbral": 0.17,
+    "f1_clase1": 0.7532751091703057,
+    "f1_macro": 0.7776883426762211,
+    "precision": 0.6955645161290323,
+    "recall": 0.8214285714285714,
+    "accuracy": 0.7803692905733722,
+    "bce": 0.48214637462225757,
+    "falsos_negativos": 75,
+    "falsos_positivos": 151
+  },
+  "prueba": {
+    "umbral": 0.17,
+    "f1_clase1": 0.7262569832402235,
+    "f1_macro": 0.757797451207386,
+    "precision": 0.6827731092436975,
+    "recall": 0.7756563245823389,
+    "accuracy": 0.7619047619047619,
+    "bce": 0.5031519154366885,
+    "falsos_negativos": 94,
+    "falsos_positivos": 151
+  },
+  "prueba_emergencia": {
+    "umbral": 0.18,
+    "f1_clase1": 0.7251995438996579,
+    "f1_macro": 0.7605675958278983,
+    "precision": 0.6943231441048034,
+    "recall": 0.7589498806682577,
+    "accuracy": 0.7657920310981535,
+    "bce": 0.5031519154366885,
+    "falsos_negativos": 101,
+    "falsos_positivos": 140
+  },
+  "latencia_p50_ms": 6.849549999998317,
+  "latencia_p95_ms": 8.29770500000393,
+  "dispositivo": "CPU",
+  "parametros": 340929,
+  "semillas": {
+    "f1_validacion": {
+      "mean": 0.7608014908644322,
+      "std": 0.009342292669021052
+    },
+    "f1_prueba": {
+      "mean": 0.733045967829855,
+      "std": 0.01022885133065378
+    },
+    "recall_prueba": {
+      "mean": 0.7653142402545744,
+      "std": 0.033441288077937475
+    },
+    "accuracy_prueba": {
+      "mean": 0.7725947521865889,
+      "std": 0.021090898361720838
+    }
+  },
+  "experimentos": {
+    "A_bigru_grande": {
+      "umbral": 0.19,
+      "f1_clase1": 0.7282976324689966,
+      "f1_macro": 0.7612453149535419,
+      "precision": 0.6916488222698073,
+      "recall": 0.7690476190476191,
+      "accuracy": 0.7657920310981535,
+      "bce": 0.49238162299599747,
+      "falsos_negativos": 97,
+      "falsos_positivos": 144,
+      "parametros": 718657,
+      "epocas": 4,
+      "mejor_epoca": 1,
+      "segundos": 15
+    },
+    "B_bigru_dropout": {
+      "umbral": 0.18,
+      "f1_clase1": 0.74090407938258,
+      "f1_macro": 0.7683668963376844,
+      "precision": 0.6899383983572895,
+      "recall": 0.8,
+      "accuracy": 0.771622934888241,
+      "bce": 0.48147037936561626,
+      "falsos_negativos": 84,
+      "falsos_positivos": 151,
+      "parametros": 718657,
+      "epocas": 5,
+      "mejor_epoca": 2,
+      "segundos": 19
+    },
+    "C_bigru_pequena": {
+      "umbral": 0.14,
+      "f1_clase1": 0.7354166666666667,
+      "f1_macro": 0.7520434881602915,
+      "precision": 0.6537037037037037,
+      "recall": 0.8404761904761905,
+      "accuracy": 0.7531584062196307,
+      "bce": 0.49179415736124044,
+      "falsos_negativos": 67,
+      "falsos_positivos": 187,
+      "parametros": 340929,
+      "epocas": 5,
+      "mejor_epoca": 2,
+      "segundos": 17
+    },
+    "D_bigru_keyword": {
+      "umbral": 0.17,
+      "f1_clase1": 0.7532751091703057,
+      "f1_macro": 0.7776883426762211,
+      "precision": 0.6955645161290323,
+      "recall": 0.8214285714285714,
+      "accuracy": 0.7803692905733722,
+      "bce": 0.48214637462225757,
+      "falsos_negativos": 75,
+      "falsos_positivos": 151,
+      "parametros": 340929,
+      "epocas": 5,
+      "mejor_epoca": 2,
+      "segundos": 17
+    },
+    "E_bilstm_keyword": {
+      "umbral": 0.23,
+      "f1_clase1": 0.7482678983833718,
+      "f1_macro": 0.7826909961715517,
+      "precision": 0.726457399103139,
+      "recall": 0.7714285714285715,
+      "accuracy": 0.7881438289601554,
+      "bce": 0.4608264622770998,
+      "falsos_negativos": 96,
+      "falsos_positivos": 122,
+      "parametros": 346945,
+      "epocas": 5,
+      "mejor_epoca": 2,
+      "segundos": 18
+    },
+    "F_gru_keyword": {
+      "umbral": 0.16,
+      "f1_clase1": 0.7402061855670103,
+      "f1_macro": 0.7542942692540935,
+      "precision": 0.6527272727272727,
+      "recall": 0.8547619047619047,
+      "accuracy": 0.7551020408163265,
+      "bce": 0.49088737785115694,
+      "falsos_negativos": 61,
+      "falsos_positivos": 191,
+      "parametros": 330497,
+      "epocas": 5,
+      "mejor_epoca": 2,
+      "segundos": 14
+    }
+  }
+}

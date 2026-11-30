@@ -22,10 +22,10 @@ Cada notebook debe ejecutarse por separado en Google Colab con «Entorno de ejec
 
 | Notebook | Contenido | Estado |
 |---|---|---|
-| `01 - exploración de datos.ipynb` | Exploración y calidad de los datos | Ejecutado en local; falta Colab |
-| `02 - preprocesado.ipynb` | Limpieza, particiones y vectorización | Ejecutado en local; falta Colab |
+| `01 - exploración de datos.ipynb` | Exploración y calidad de los datos | Verificado en Colab |
+| `02 - preprocesado.ipynb` | Limpieza, particiones y vectorización | Verificado en Colab |
 | `03 - arquitectura de linea de base.ipynb` | TF-IDF con modelos lineales | Ejecutado en local; falta Colab |
-| `04 - modelos de secuencia.ipynb` | BiGRU y BiLSTM | Pendiente |
+| `04 - modelos de secuencia.ipynb` | BiGRU y BiLSTM | Ejecutado en local; falta Colab |
 | `05 - embeddings glove.ipynb` | Modelos recurrentes con GloVe | Pendiente |
 | `06 - distilbert.ipynb` | Comparación con un Transformer | Pendiente |
 | `07 - comparacion de resultados.ipynb` | Métricas, errores y latencia | Pendiente |
@@ -50,7 +50,7 @@ Los datos no se incluyen en el repositorio. Para ejecutar los notebooks:
 | Modelo | F1 clase 1 | F1 macro | Recall clase 1 | Accuracy | Latencia p95 (ms) | Kaggle |
 |---|---|---|---|---|---|---|
 | TF-IDF + regresión logística (línea de base) | 0.737 | 0.780 | 0.726 | 0.789 | 3.5 | — |
-| BiGRU / BiLSTM | — | — | — | — | — | — |
+| BiGRU con `keyword` (embeddings desde cero) | 0.726 | 0.758 | 0.776 | 0.762 | 8.3 | — |
 | BiRNN + GloVe | — | — | — | — | — | — |
 | DistilBERT | — | — | — | — | — | — |
 
