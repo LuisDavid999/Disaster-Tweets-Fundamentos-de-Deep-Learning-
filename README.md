@@ -60,10 +60,3 @@ El notebook 06 descarga con [KerasHub](https://keras.io/keras_hub/) el modelo p�
 
 Métricas sobre la partición de prueba interna, con el umbral elegido en validación. Latencia medida en CPU en un equipo local, salvo la de DistilBERT, medida en GPU en Colab. Las diferencias de F1 frente a la línea de base no son concluyentes (ver el notebook 07).
 
-## Limitaciones
-
-*Pendiente: sesgos del dataset, errores frecuentes y condiciones de uso. El modelo es un ejercicio académico y no debe usarse como único filtro en emergencias reales.*
-
-## Referencias
-
-*Pendiente: fuentes de datos, embeddings y modelos preentrenados utilizados.*
