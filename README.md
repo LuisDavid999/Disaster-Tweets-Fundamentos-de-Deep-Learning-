@@ -26,9 +26,9 @@ Cada notebook debe ejecutarse por separado en Google Colab con «Entorno de ejec
 | `02 - preprocesado.ipynb` | Limpieza, particiones y vectorización | Verificado en Colab |
 | `03 - arquitectura de linea de base.ipynb` | TF-IDF con modelos lineales | Verificado en Colab |
 | `04 - modelos de secuencia.ipynb` | BiGRU y BiLSTM | Verificado en Colab |
-| `05 - embeddings glove.ipynb` | Modelos recurrentes con GloVe | Ejecutado en local; falta Colab |
+| `05 - embeddings glove.ipynb` | Modelos recurrentes con GloVe | Verificado en Colab |
 | `06 - distilbert.ipynb` | Comparación con un Transformer | Pendiente |
-| `07 - comparacion de resultados.ipynb` | Métricas, errores y latencia | Pendiente |
+| `07 - comparacion de resultados.ipynb` | Métricas, errores y latencia | Ejecutado en local; falta Colab |
 
 ## Datos
 
