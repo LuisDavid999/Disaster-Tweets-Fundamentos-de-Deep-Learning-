@@ -14,7 +14,7 @@ Autor: Luis David Martínez Galindo.
 ## Documentos
 
 - [ENTREGA1.PDF](ENTREGA1.PDF): informe de la primera entrega.
-- `INFORME_PROYECTO.PDF`: informe final. *Pendiente.*
+- [INFORME_PROYECTO.PDF](INFORME_PROYECTO.PDF): informe final.
 
 ## Notebooks
 
@@ -28,7 +28,7 @@ Cada notebook debe ejecutarse por separado en Google Colab con «Entorno de ejec
 | `04 - modelos de secuencia.ipynb` | BiGRU y BiLSTM | Verificado en Colab |
 | `05 - embeddings glove.ipynb` | Modelos recurrentes con GloVe | Verificado en Colab |
 | `06 - distilbert.ipynb` | Comparación con un Transformer (requiere GPU) | Verificado en Colab |
-| `07 - comparacion de resultados.ipynb` | Métricas, errores y latencia | Falta repetirlo en Colab con los cuatro modelos |
+| `07 - comparacion de resultados.ipynb` | Métricas, errores y latencia | Verificado en Colab |
 
 ## Datos
 
