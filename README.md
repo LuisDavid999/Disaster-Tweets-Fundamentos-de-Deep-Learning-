@@ -24,9 +24,9 @@ Cada notebook debe ejecutarse por separado en Google Colab con «Entorno de ejec
 |---|---|---|
 | `01 - exploración de datos.ipynb` | Exploración y calidad de los datos | Verificado en Colab |
 | `02 - preprocesado.ipynb` | Limpieza, particiones y vectorización | Verificado en Colab |
-| `03 - arquitectura de linea de base.ipynb` | TF-IDF con modelos lineales | Ejecutado en local; falta Colab |
-| `04 - modelos de secuencia.ipynb` | BiGRU y BiLSTM | Ejecutado en local; falta Colab |
-| `05 - embeddings glove.ipynb` | Modelos recurrentes con GloVe | Pendiente |
+| `03 - arquitectura de linea de base.ipynb` | TF-IDF con modelos lineales | Verificado en Colab |
+| `04 - modelos de secuencia.ipynb` | BiGRU y BiLSTM | Verificado en Colab |
+| `05 - embeddings glove.ipynb` | Modelos recurrentes con GloVe | Ejecutado en local; falta Colab |
 | `06 - distilbert.ipynb` | Comparación con un Transformer | Pendiente |
 | `07 - comparacion de resultados.ipynb` | Métricas, errores y latencia | Pendiente |
 
@@ -45,13 +45,15 @@ Los datos no se incluyen en el repositorio. Para ejecutar los notebooks:
 2. Descargue `nlp-getting-started.zip` desde la pestaña [Data](https://www.kaggle.com/competitions/nlp-getting-started/data).
 3. En Colab, ejecute el notebook y suba el zip cuando aparezca el botón. En local, copie el zip en la carpeta del repositorio.
 
+El notebook 05 descarga además los vectores [GloVe Twitter](https://nlp.stanford.edu/projects/glove/) de 100 dimensiones (unos 406 MB, sin cuenta) desde [gensim-data](https://github.com/RaRe-Technologies/gensim-data).
+
 ## Resultados
 
 | Modelo | F1 clase 1 | F1 macro | Recall clase 1 | Accuracy | Latencia p95 (ms) | Kaggle |
 |---|---|---|---|---|---|---|
 | TF-IDF + regresión logística (línea de base) | 0.737 | 0.780 | 0.726 | 0.789 | 3.5 | — |
 | BiGRU con `keyword` (embeddings desde cero) | 0.726 | 0.758 | 0.776 | 0.762 | 8.3 | — |
-| BiRNN + GloVe | — | — | — | — | — | — |
+| BiGRU + GloVe con ajuste fino | 0.753 | 0.790 | 0.759 | 0.797 | 8.5 | — |
 | DistilBERT | — | — | — | — | — | — |
 
 Métricas sobre la partición de prueba interna, con el umbral elegido en validación. Latencia medida en CPU en un equipo local.

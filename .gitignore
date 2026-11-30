@@ -9,7 +9,8 @@ kaggle.json
 # Modelos y descargas
 *.keras
 *.h5
-glove*
+glove-twitter-*
+glove.*
 
 # Python
 __pycache__/
