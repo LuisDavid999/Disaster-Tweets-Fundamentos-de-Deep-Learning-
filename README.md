@@ -27,8 +27,8 @@ Cada notebook debe ejecutarse por separado en Google Colab con «Entorno de ejec
 | `03 - arquitectura de linea de base.ipynb` | TF-IDF con modelos lineales | Verificado en Colab |
 | `04 - modelos de secuencia.ipynb` | BiGRU y BiLSTM | Verificado en Colab |
 | `05 - embeddings glove.ipynb` | Modelos recurrentes con GloVe | Verificado en Colab |
-| `06 - distilbert.ipynb` | Comparación con un Transformer | Pendiente |
-| `07 - comparacion de resultados.ipynb` | Métricas, errores y latencia | Ejecutado en local; falta Colab |
+| `06 - distilbert.ipynb` | Comparación con un Transformer (requiere GPU) | Falta ejecutarlo en Colab |
+| `07 - comparacion de resultados.ipynb` | Métricas, errores y latencia | Verificado en Colab |
 
 ## Datos
 
@@ -46,6 +46,8 @@ Los datos no se incluyen en el repositorio. Para ejecutar los notebooks:
 3. En Colab, ejecute el notebook y suba el zip cuando aparezca el botón. En local, copie el zip en la carpeta del repositorio.
 
 El notebook 05 descarga además los vectores [GloVe Twitter](https://nlp.stanford.edu/projects/glove/) de 100 dimensiones (unos 406 MB, sin cuenta) desde [gensim-data](https://github.com/RaRe-Technologies/gensim-data).
+
+El notebook 06 descarga con [KerasHub](https://keras.io/keras_hub/) el modelo público `distil_bert_base_en_uncased`.
 
 ## Resultados
 
